@@ -275,4 +275,4 @@ The built frontend (`frontend/dist`) is deployed to the **`gh-pages`** branch (w
 **Prakhar** — SEM-III CSE-26  
 GitHub: [@prakharti123](https://github.com/prakharti123)
 
-*Originally created by [@priyanshupal3110-ai](https://github.com/priyanshupal3110-ai).*
+
